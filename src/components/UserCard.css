@@ -1,0 +1,64 @@
+.user-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.user-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0052D4, #4364F7);
+  border-radius: 20px 20px 0 0;
+}
+
+.user-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.user-header {
+  text-align: center;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.avatar {
+  background: linear-gradient(135deg, #0052D4, #4364F7);
+  color: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  line-height: 70px;
+  margin: 0 auto 12px;
+  font-weight: 900;
+  font-family: 'Montserrat', sans-serif;
+  box-shadow: 0 8px 16px rgba(0, 82, 212, 0.3);
+}
+
+.username {
+  color: #666;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.user-details p {
+  font-size: 0.95rem;
+  margin: 6px 0;
+  color: #1E2A38;
+  font-weight: 400;
+  position: relative;
+  z-index: 1;
+}

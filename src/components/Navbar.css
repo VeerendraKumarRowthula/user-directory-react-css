@@ -1,0 +1,42 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #0052D4, #4364F7);
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite;
+  padding: 15px 40px;
+  color: white;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.navbar h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.navbar a {
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  padding: 8px 16px;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar a:hover {
+  background: linear-gradient(135deg, #00C9A7, #FF6B6B);
+  border-color: #00C9A7;
+  box-shadow: 0 0 20px rgba(0, 201, 167, 0.5);
+  transform: translateY(-2px);
+}

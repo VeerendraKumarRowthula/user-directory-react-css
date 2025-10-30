@@ -1,0 +1,11 @@
+.footer {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 20px 0;
+  margin-top: auto;
+  font-size: 0.9rem;
+  color: #1E2A38;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 -4px 8px rgba(0, 0, 0, 0.05);
+}
